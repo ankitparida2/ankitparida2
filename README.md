@@ -1,85 +1,27 @@
-
-<div align="center">
-
-<img src="https://github.com/ankitparida2/ankitparida2/blob/main/github-header-banner.png" width="100%" alt="Ankit Parida GitHub Banner"/>
-
-# Hi 👋, I'm Ankit Parida
-
-### Python Full Stack Developer | B.Tech CSE Graduate
-
-Building practical web applications with Python and modern technologies.
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 B.Tech in Computer Science and Engineering (2026)
-- 💻 Aspiring Software Engineer
-- 🌱 Currently improving my Python Full Stack Development skills
-- 🔭 Working on an AI-Powered Healthcare Management System
-- 💡 Interested in Backend Development and Web Application Development
-- 📍 Bengaluru, India
-
-## 🛠️ Languages and Technologies
-
-<p align="left">
-<a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/></a>
-<a href="https://www.djangoproject.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="45" height="45" alt="Django"/></a>
-<a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/></a>
-<a href="https://getbootstrap.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="45" height="45" alt="Bootstrap"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/></a>
-<a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/></a>
-<a href="https://github.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/></a>
-</p>
-
-## 🚀 Featured Projects
-
-### 🏥 AI-Powered Healthcare Management System
-- Developed using Python, Django and MySQL.
-- User authentication and role-based access.
-- Patient record management.
-- AI-powered healthcare chatbot.
-
-### 🚗 Driver Drowsiness Detection
-- Developed using Python and OpenCV.
-- Detects driver eye closure.
-- Provides alerts to improve driving safety.
-
-## 📊 GitHub Statistics
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ankitparida2&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitparida2&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ankitparida2&theme=tokyonight" alt="GitHub Streak"/>
-</p>
-
-## 🤝 Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/ankitparida2003/">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="35" height="35" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/ankitparida2">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="35" height="35" alt="GitHub"/>
-</a>
-</p>
-
-📧 **Email:** paridaankit457@gmail.com
-
----
-
-<div align="center">
-
-### 💻 Build • Learn • Innovate • Grow 🚀
-
-</div>
+![LOGO]\(https\://github.com/ankitparida2/ankitparida2/blob/main/github-header-banner.png)\
+\<h1 align="center">Hi 👋, I'm Ankit Parida\</h1>\
+\<h3 align="center">“Aspiring Data Scientist | Generative AI & Machine Learning Enthusiast | Data Analytics Explorer”\</h3>\
+\<img align="right"src="https\://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif" alt="coding gif" width="300"/>\
+\</p>\
+\
+\- 👨‍💻 All of my projects are available at [https\://github.com/ankitparida2?tab=repositories]\(https\://github.com/ankitparida2?tab=repositories)\
+\
+\- 📫 How to reach me \*\*paridaankit457@gmail.com\*\*\
+\
+\- ⚡ Fun fact \*\*I am Funny\*\*\
+\
+\<h3 align="left">Connect with me:\</h3>\
+\<p align="left">\
+\<a href="https\://linkedin.com/in/ankit parida" target="blank">\<img align="center" src="https\://raw\.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ankit parida" height="30" width="40" />\</a>\
+\<a href="https\://fb.com/ankit parida" target="blank">\<img align="center" src="https\://raw\.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ankit parida" height="30" width="40" />\</a>\
+\<a href="https\://instagram.com/ankitparidax" target="blank">\<img align="center" src="https\://raw\.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ankitparidax" height="30" width="40" />\</a>\
+\</p>\
+\
+\<h3 align="left">Languages and Tools:\</h3>\
+\<p align="left"> \<a href="https\://developer.android.com" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> \</a> \<a href="https\://aws.amazon.com" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> \</a> \<a href="https\://www\.cprogramming.com/" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> \</a> \<a href="https\://www\.w3schools.com/cpp/" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> \</a> \<a href="https\://www\.java.com" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> \</a> \<a href="https\://developer.mozilla.org/en-US/docs/Web/JavaScript" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> \</a> \<a href="https\://www\.mysql.com/" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> \</a> \<a href="https\://opencv.org/" target="\_blank" rel="noreferrer"> \<img src="https\://www\.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> \</a> \<a href="https\://pandas.pydata.org/" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> \</a> \<a href="https\://www\.php.net" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> \</a> \<a href="https\://www\.python.org" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> \</a> \<a href="https\://seaborn.pydata.org/" target="\_blank" rel="noreferrer"> \<img src="https\://seaborn.pydata.org/\_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> \</a> \<a href="https\://www\.tensorflow\.org" target="\_blank" rel="noreferrer"> \<img src="https\://www\.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> \</a> \</p>\
+\
+\<p>\<img align="left" src="https\://github-readme-stats.vercel.app/api/top-langs?username=ankitparida2&show_icons=true&locale=en&layout=compact" alt="ankitparida2" />\</p>\
+\
+\<p>\&nbsp;\<img align="center" src="https\://github-readme-stats.vercel.app/api?username=ankitparida2&show_icons=true&locale=en" alt="ankitparida2" />\</p>\
+\
+\<p>\<img align="center" src="https\://github-readme-streak-stats.herokuapp.com/?user=ankitparida2&" alt="ankitparida2" />\</p>\
