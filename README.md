@@ -1,5 +1,5 @@
 
-![LOGO](https://github.com/ankitparida2/ankitparida2/blob/main/github-header-banner.png)
+![LOGO](https://github.com/ankitparida2/ankitparida2/blob/main/Ankit%20Parida%20Developer%20Banner.png)
 
 <h1 align="center">Hi 👋, I'm Ankit Parida</h1>
 
@@ -10,8 +10,6 @@
 - 👨‍💻 All of my projects are available at [My GitHub Repositories](https://github.com/ankitparida2?tab=repositories)
 
 - 🌱 Currently improving my skills in Python, Django and Full Stack Development.
-
-- 🔭 Working on an AI-Powered Healthcare Management System.
 
 - 📫 How to reach me **paridaankit457@gmail.com**
 
